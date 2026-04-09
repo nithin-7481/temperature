@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="top-bar">
+    <h2>🌡 Converter</h2>
+    <button id="toggleDark">🌙</button>
+  </div>
+
+  <input type="number" id="inputTemp" placeholder="Enter value">
+
+  <div class="selectors">
+    <select id="fromUnit">
+      <option value="C">°C</option>
+      <option value="F">°F</option>
+      <option value="K">K</option>
+    </select>
+
+    <span>➡</span>
+
+    <select id="toUnit">
+      <option value="F">°F</option>
+      <option value="C">°C</option>
+      <option value="K">K</option>
+    </select>
+  </div>
+
+  <h3 id="result">--</h3>
+
+  <div class="history">
+    <h4>📊 History</h4>
+    <ul id="historyList"></ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
